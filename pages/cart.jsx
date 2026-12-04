@@ -300,16 +300,16 @@ function CartItem({ item, onIncrease, onDecrease, onRemove }) {
       <div className="flex flex-col xs:flex-row gap-3 xs:gap-4 p-3 xs:p-4 sm:p-5">
 
         {/* Product image */}
-        <div className="relative w-full xs:w-20 sm:w-24 md:w-28 h-40 xs:h-20 sm:h-24 md:h-28 
+        <div className="relative w-16 h-16 xs:w-[65px] xs:h-[65px] sm:w-20 sm:h-20 md:w-[90px] md:h-[90px]
                         rounded-xl overflow-hidden bg-cream-100 shrink-0 border border-cream-200">
           {imgErr || !item.image ? (
-            <div className="w-full h-full flex items-center justify-center text-3xl sm:text-4xl">
+            <div className="w-full h-full flex items-center justify-center text-2xl sm:text-3xl">
               {categoryEmoji(item.category)}
             </div>
           ) : (
             <Image
               src={item.image} alt={item.name} fill
-              sizes="(max-width: 475px) 100vw, (max-width: 640px) 80px, (max-width: 768px) 96px, 112px"
+              sizes="(max-width: 475px) 65px, (max-width: 640px) 80px, 90px"
               className="object-cover"
               onError={() => setImgErr(true)}
               unoptimized
