@@ -1,0 +1,114 @@
+/* ── Google Fonts: Playfair Display (headings) + Poppins (body) ── */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Cream background, Coffee Brown text, Poppins body */
+  body {
+    @apply bg-cream-100 text-coffee-500 font-poppins antialiased;
+  }
+
+  /* Playfair Display for all headings */
+  h1, h2, h3, h4 {
+    @apply font-playfair;
+  }
+}
+
+@layer components {
+
+  /* ── Primary button: Coffee Brown bg → Caramel on hover ── */
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-coffee-500 text-cream-100 font-poppins font-semibold
+           px-8 py-3.5 rounded-full tracking-wide transition-all duration-300
+           hover:bg-coffee-300 hover:shadow-lg hover:shadow-coffee-500/30 hover:-translate-y-0.5
+           active:translate-y-0 active:shadow-none;
+  }
+
+  /* ── Outline button: Coffee Brown border → filled on hover ── */
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border-2 border-coffee-500 text-coffee-500 font-poppins
+           font-semibold px-8 py-3.5 rounded-full tracking-wide transition-all duration-300
+           hover:bg-coffee-500 hover:text-cream-100 hover:shadow-lg hover:-translate-y-0.5
+           active:translate-y-0;
+  }
+
+  /* ── Section wrapper ── */
+  .section-padding {
+    @apply px-6 py-20 md:px-12 lg:px-24 xl:px-32;
+  }
+
+  /* ── Section heading helpers ── */
+  .section-tag {
+    @apply text-sm font-poppins font-semibold tracking-[0.2em] uppercase text-caramel;
+  }
+
+  .section-title {
+    @apply font-playfair text-3xl md:text-4xl lg:text-5xl font-bold text-coffee-500 leading-tight;
+  }
+
+  .section-subtitle {
+    @apply font-poppins text-coffee-200 text-base md:text-lg leading-relaxed max-w-xl;
+  }
+
+  /* ── Product card: White background, cream border ── */
+  .product-card {
+    @apply bg-white rounded-2xl overflow-hidden shadow-sm border border-cream-200
+           transition-all duration-300 hover:-translate-y-2 hover:shadow-xl
+           hover:shadow-coffee-500/10 cursor-pointer;
+  }
+
+  /* ── Ornament divider ── */
+  .ornament-divider {
+    @apply flex items-center gap-3 my-2;
+  }
+  .ornament-divider::before,
+  .ornament-divider::after {
+    content: '';
+    @apply flex-1 h-px bg-cream-200;
+  }
+}
+
+@layer utilities {
+  /* Gradient text: Caramel → Coffee Brown */
+  .text-gradient {
+    @apply bg-gradient-to-r from-coffee-300 to-coffee-500 bg-clip-text text-transparent;
+  }
+
+  /* Hero section warm cream gradient */
+  .bg-hero-gradient {
+    background: linear-gradient(135deg, #F5EBDD 0%, #EDD9BA 50%, #E0C89A 100%);
+  }
+
+  /* Frosted glass card */
+  .glass-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  /* Staggered animation delays */
+  .delay-100 { animation-delay: 100ms; }
+  .delay-200 { animation-delay: 200ms; }
+  .delay-300 { animation-delay: 300ms; }
+  .delay-400 { animation-delay: 400ms; }
+  .delay-500 { animation-delay: 500ms; }
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar        { width: 6px; }
+::-webkit-scrollbar-track  { background: #F5EBDD; }
+::-webkit-scrollbar-thumb  { background: #8B5E3C; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #3B2416; }
+
+/* ── Text selection ── */
+::selection {
+  background-color: #8B5E3C;
+  color: #F5EBDD;
+}

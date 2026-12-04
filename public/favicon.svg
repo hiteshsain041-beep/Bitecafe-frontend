@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Background -->
+  <rect width="32" height="32" rx="8" fill="#3B2416"/>
+  <!-- Coffee cup body -->
+  <path d="M6 11h16v9a4 4 0 01-4 4H10a4 4 0 01-4-4V11z" fill="none" stroke="#F5EBDD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cup handle -->
+  <path d="M22 14h1a3 3 0 010 6h-1" fill="none" stroke="#F5EBDD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Steam lines -->
+  <path d="M11 7v2M16 7v2M21 7v2" fill="none" stroke="#8B5E3C" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
